@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+body,
+html {
+    height: 100%;
+    font-family: sans-serif
+}
+.khunglon {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f7f6;
+    padding: 20px;
+}
+.hopdangnhap {
+    background: #fff;
+    width: 100%;
+    max-width: 600px;
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.tieude {
+    text-align: left;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #000
+}
+.mota {
+    text-align: left;
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 45px
+}
+.oinput {
+    text-align: left;
+    margin-bottom: 15px
+}
+.oinput label {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333
+}
+input {
+    width: 100%;
+    height: 55px;
+    padding: 0 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+    background: #fafafa;
+    outline: none;
+}
+
+input.vien_do {
+    border: 2px solid red !important;
+    background: #fff5f5; 
+}
+.loi {
+    color: red;
+    font-size: 13px;
+    margin-top: 8px;
+    display: block;
+    min-height: 20px
+}
+.hangngang {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0 40px 0;
+}
+.nhotaikhoan {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px
+}
+.nhotaikhoan input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer
+}
+.quenmk {
+    font-size: 15px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold
+}
+.nutbam {
+    width: 100%;
+    height: 60px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.nutbam:hover {
+    background: #1d4ed8
+}
+.chuyentrang {
+    margin-top: 35px;
+    font-size: 15px;
+    color: #666
+}
+a {
+    color: #2563eb;
+    text-decoration: none
+}
+@media (max-width:600px) {
+    .khunglon {
+        padding: 0
+    }
+    .hopdangnhap {
+        max-width: 100%;
+        height: 100vh;
+        border-radius: 0;
+        padding: 40px 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .tieude {
+        font-size: 32px
+    }
+}

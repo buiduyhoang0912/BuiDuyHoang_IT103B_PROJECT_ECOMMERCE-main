@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Quản lý danh mục</title>
+    <link rel="stylesheet" href="../codecss/themdanhmuc.css">
+    <link rel="stylesheet" href="../codecss/capnhatdanhmuc.css">
+    <link rel="stylesheet" href="../codecss/quanlydanhmucsanpham.css">
+</head>
+
+<body>
+    <div class="khunglon">
+        <div class="menutrai">
+            <div class="logo">
+                <div class="o_lua">
+                    <img src="../img/Fire.png" alt="Ngọn lửa logo">
+                </div>
+                <span class="ten_ecommerce">Ecommerce</span>
+            </div>
+            <ul class="menulist">
+                <li>
+                    <a href="../codehtml/trangthongke.html">
+                        <img src="../img/thống kê.png" class="anh_menu" alt=""> Thống kê
+                    </a>
+                </li>
+                <li class="kichhoat">
+                    <a href="../codehtml/quanlydanhmucsanpham.html">
+                        <img src="../img/danh mục.png" class="anh_menu" alt=""> Danh mục
+                    </a>
+                </li>
+                <li>
+                    <a href="../codehtml/quanlysanpham.html">
+                        <img src="../img/sản phẩm.png" class="anh_menu" alt=""> Sản phẩm
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="vungphai">
+            <div class="thanhtren">
+                <img src="../img/chuông.png" class="icon_goc" alt="">
+                <img src="../img/Ellipse 6.png" class="anhdaidien" alt="User">
+            </div>
+            <div class="noidung">
+                <div class="hangdau">
+                    <h2>Danh mục</h2>
+                    <button class="nutthem" onclick="moModal()">Thêm mới danh mục</button>
+                </div>
+            </div>
+            <div class="thanhloc">
+                <select id="sap_xep">
+                    <option value="moi_nhat">Mới nhất</option>
+                    <option value="ten_az">Tên A -> Z</option>
+                    <option value="ten_za">Tên Z -> A</option>
+                </select>
+
+                <select id="loc_trang_thai">
+                    <option value="Tất cả">Tất cả trạng thái</option>
+                    <option value="Đang hoạt động">Đang hoạt động</option>
+                    <option value="Ngừng hoạt động">Ngừng hoạt động</option>
+                </select>
+
+                <div class="timkiem">
+                    <input type="text" placeholder="Tìm kiếm danh mục theo tên">
+                    <button type="button" class="nut_tim_kiem">
+                        <img src="../img/tìm kiếm.png" alt="Tìm kiếm">
+                    </button>
+                </div>
+            </div>
+            <div class="bangdulieu">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Mã danh mục <i class=""></i></th>
+                            <th>Tên danh mục <i class=""></i></th>
+                            <th>Trạng thái</th>
+                            <th>Chức năng</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr onclick="sua_danhmuc('DM001')">
+                            <td>DM001</td>
+                            <td>Quần áo</td>
+                            <td><span class="tt trangthaion"><i class="dot"></i> Đang hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM001')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM001')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM002')">
+                            <td>DM002</td>
+                            <td>Kính mắt</td>
+                            <td><span class="tt trangthaioff"><i class="dot"></i> Ngừng hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM002')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM002')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM003')">
+                            <td>DM003</td>
+                            <td>Giày dép</td>
+                            <td><span class="tt trangthaion"><i class="dot"></i> Đang hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM003')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM003')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM004')">
+                            <td>DM004</td>
+                            <td>Thời trang nam</td>
+                            <td><span class="tt trangthaioff"><i class="dot"></i> Ngừng hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM004')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM004')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM005')">
+                            <td>DM005</td>
+                            <td>Thời trang nữ</td>
+                            <td><span class="tt trangthaioff"><i class="dot"></i> Ngừng hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM005')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM005')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM006')">
+                            <td>DM006</td>
+                            <td>Hoa quả</td>
+                            <td><span class="tt trangthaioff"><i class="dot"></i> Ngừng hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM006')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM006')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM007')">
+                            <td>DM007</td>
+                            <td>Rau</td>
+                            <td><span class="tt trangthaion"><i class="dot"></i> Đang hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('DM007')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('DM007')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                        <tr onclick="sua_danhmuc('DM008')">
+                            <td>MD008</td>
+                            <td>Điện thoại</td>
+                            <td><span class="tt trangthaioff"><i class="dot"></i> Ngừng hoạt động</span></td>
+                            <td>
+                                <button class="nut_hanh_dong nut_xoa" title="Xóa" onclick="xoa_danhmuc('MD008')">
+                                    <img src="../img/Button.png" alt="Xóa">
+                                </button>
+                                <button class="nut_hanh_dong nut_sua" title="Sửa" onclick="sua_danhmuc('MD008')">
+                                    <img src="../img/Button (1).png" alt="Sửa">
+                                </button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="phantrang">
+                <button><img src="../img/muitenngang.png"></button>
+                <button>1</button>
+                <button>2</button>
+                <button class="trangactive">3</button>
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button>7</button>
+                <button>...</button>
+                <button>20</button>
+                <button><img src="../img/next.png"></button>
+            </div>
+        </div>
+    </div>
+    </div>
+    <!-- 
+    thêm danh mục -->
+    <div class="khung_modal" id="myModal">
+        <div class="noi_dung_modal">
+            <div class="tieu_de_modal">
+                <span>Thêm mới danh mục</span>
+                <span class="nut_tat" onclick="dongModal()">&times;</span>
+            </div>
+
+            <div class="than_modal">
+                <div class="o_nhap_lieu">
+                    <label>Mã danh mục <span class="dau_sao">*</span></label>
+                    <input type="text">
+                    <span class="thong_bao_loi">Mã danh mục không được để trống</span>
+                </div>
+
+                <div class="o_nhap_lieu">
+                    <label>Tên danh mục <span class="dau_sao">*</span></label>
+                    <input type="text">
+                    <span class="thong_bao_loi">Tên danh mục không được để trống</span>
+                </div>
+
+                <div class="chon_trang_thai">
+                    <label>Trạng thái</label>
+                    <div class="nhom_radio">
+                        <label><input type="radio" name="status" checked> Đang hoạt động</label>
+                        <label><input type="radio" name="status"> Ngừng hoạt động</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chan_modal">
+                <button class="nut_huy" onclick="dongModal()">Hủy</button>
+                <button class="nut_them" id="nut_xac_nhan_them">Thêm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CẬP NHẬT DANH MỤC -->
+    <div class="khung_modal" id="modal_cap_nhat">
+        <div class="noi_dung_modal">
+            <div class="tieu_de_modal">
+                <span>Cập nhật danh mục</span>
+                <span class="nut_tat" onclick="dongModalCapNhat()">&times;</span>
+            </div>
+
+            <div class="than_modal">
+                <div class="o_nhap_lieu">
+                    <label>Mã danh mục</label>
+                    <input type="text" id="sua_ma" readonly>
+                </div>
+
+                <div class="o_nhap_lieu">
+                    <label>Tên danh mục <span class="dau_sao">*</span></label>
+                    <input type="text" id="sua_ten">
+                    <span class="thong_bao_loi">Tên danh mục không được để trống</span>
+                </div>
+
+                <div class="chon_trang_thai">
+                    <label>Trạng thái</label>
+                    <div class="nhom_radio">
+                        <label><input type="radio" name="trang_thai_sua" id="sua_on"> Đang hoạt động</label>
+                        <label><input type="radio" name="trang_thai_sua" id="sua_off"> Ngừng hoạt động</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chan_modal">
+                <button class="nut_huy" onclick="dongModalCapNhat()">Hủy</button>
+                <button class="nut_them" onclick="luuThayDoi()">Lưu thay đổi</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL THÔNG BÁOO -->
+    <div id="modal_xac_nhan_xoa" class="khung_modal">
+        <div class="modal_xac_nhan">
+            <h3>Xác nhận</h3>
+            <p>Bạn có chắc muốn xóa <strong id="ten_sp_xoa">Sản phẩm</strong> khỏi hệ thống?</p>
+            <div class="chan_modal">
+                <button class="nut_huy" onclick="dongModalXoa()">Hủy</button>
+                <button class="nut_xoa_modal" id="nut_chot_xoa">Xóa</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast_thanh_cong" class="toast">
+        <img src="../icon/Subtract.png" class="icon_tich_img">
+        <div class="van_ban">
+            <div class="tieu_de_toast">Thành công</div>
+            <div class="mo_ta_toast">Xóa sản phẩm thành công</div>
+        </div>
+        <div class="nut_dong_toast" onclick="dongToast()">×</div>
+    </div>
+
+    <script src="../codejs/quanlydanhmucsanpham.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập hệ thống</title>
+    <link rel="stylesheet" href="../codecss/trangdangnhap.css">
+</head>
+<body>
+    <div class="khunglon">
+        <div class="hopdangnhap">
+            <h1 class="tieude">Đăng nhập</h1>
+            <p class="mota">Đăng nhập tài khoản để sử dụng hệ thống quản lý.</p>
+            
+            <div class="oinput">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Nhập email của bạn">
+                <span id="loiemail" class="loi"></span>
+            </div>
+
+            <div class="oinput">
+                <label>Mật khẩu</label>
+                <input type="password" id="matkhau" placeholder="Nhập mật khẩu">
+                <span id="loimatkhau" class="loi"></span>
+            </div>
+
+            <div class="hangngang">
+                <div class="nhotaikhoan">
+                    <input type="checkbox" id="checknho">
+                    <label for="checknho">Nhớ tài khoản</label>
+                </div>
+                <a href="#" class="quenmk">Quên mật khẩu?</a>
+            </div>
+
+            <button class="nutbam" onclick="xuly()">Đăng nhập</button>
+
+            <p class="chuyentrang">Bạn chưa có tài khoản? <a href="../codehtml/trangdangki.html">Đăng ký</a></p>
+        </div>
+    </div>
+    <script src="../codejs/trangdangnhap.js"></script>
+</body>
+</html>

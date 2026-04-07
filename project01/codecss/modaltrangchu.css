@@ -1,0 +1,117 @@
+/* Import font chữ hiện đại */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap');
+
+/* --- PHẦN CƠ BẢN --- */
+.user-wrapper {
+    position: relative; /* Gốc tọa độ cho modal */
+    display: inline-block;
+}
+
+.user-icon {
+    width: 28px;
+    cursor: pointer;
+    display: block;
+    transition: transform 0.2s;
+}
+
+.user-icon:hover {
+    transform: scale(1.1);
+}
+
+/* --- PHẦN MODAL (Dropdown) --- */
+/* Thay thế cho class .all cũ */
+.all {
+    position: absolute;
+    top: 100%;      /* Hiện ngay dưới icon */
+    right: 0;       /* Canh lề phải bằng với icon */
+    padding-top: 15px;
+    z-index: 9999;
+    display: none;  /* Mặc định ẩn */
+    min-width: 280px;
+}
+
+/* Hiển thị khi hover vào vùng chứa */
+.user-wrapper:hover .all {
+    display: block;
+    animation: slideDown 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Lớp đệm (all-1) - Không cần thiết phải chiếm 100% nữa */
+.all-1 {
+    width: 100%;
+}
+
+/* Card trắng trung tâm (all-2) */
+.all-2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 20px;
+    /* Đổ bóng đậm hơn để nổi bật trên nền trang chủ */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+/* Tiêu đề trong modal */
+.all-2 h1 {
+    font-size: 20px; /* Nhỏ lại cho cân đối menu */
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+}
+
+/* --- STYLE NÚT BẤM (Giữ nguyên logic của bạn) --- */
+.all-2 button {
+    width: 100%;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    margin-bottom: 0; /* Xóa margin cũ */
+}
+
+.qldm {
+    background-color: #5e57e9;
+    color: white;
+}
+
+.qldm:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(94, 87, 233, 0.3);
+}
+
+.qlsp {
+    background-color: #13c9ba;
+    color: white;
+}
+
+.qlsp:hover {
+    background-color: #0f766e;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(19, 201, 186, 0.3);
+}
+
+/* Hiệu ứng trượt */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Quản lý khoảng cách thẻ br bên trong modal */
+.all-2 br {
+    display: block;
+    content: "";
+    margin-bottom: 8px;
+}
